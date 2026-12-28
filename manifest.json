@@ -1,0 +1,9 @@
+{
+  "name": "Earshot",
+  "description": "Hear your PC on your phone with Earshot, and get likes, your playlists and search there too. Needs Earshot on the PC.",
+  "preview": "preview.png",
+  "main": "earshot.js",
+  "readme": "README.md",
+  "authors": [{ "name": "davidxx04", "url": "https://github.com/davidxx04" }],
+  "tags": ["remote", "phone", "earshot"]
+}
