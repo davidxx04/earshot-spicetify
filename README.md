@@ -12,15 +12,25 @@ your Windows PC on your Android phone from anywhere. With this extension the pho
 
 ## Install
 
-You need [Earshot](https://github.com/davidxx04/earshot#quick-start) on the PC and
-[Spicetify](https://spicetify.app/docs/getting-started).
+You need [Earshot](https://github.com/davidxx04/earshot#quick-start) on the PC.
 
-**From Earshot (easiest).** Open the Earshot panel from its icon next to the clock. The *Overview* offers the extension:
-press **Install**. Earshot downloads the latest release, checks that it is signed by the author, turns off the stock
-`webnowplaying.js`, turns this one on and restarts the player.
+### From the Marketplace
 
-**From the Marketplace.** In the player, open *Marketplace*, search for **Earshot** and press *Install*. Then turn off the
-stock extension: `spicetify config extensions webnowplaying.js-` and `spicetify apply`.
+1. Install [Spicetify](https://spicetify.app/docs/getting-started). When its installer offers the **Marketplace**, say yes.
+   If you already have Spicetify without it, [add it](https://github.com/spicetify/marketplace/wiki/Installation).
+2. In the player, open the **Marketplace**: the cart at the top.
+3. Search for **earshot**, point at the card and press the round **Install** button. If it asks to reload, accept.
+
+![The cart opens the Marketplace, the search box finds Earshot, and the round button on its card installs it](install.png)
+
+If you use the stock `webnowplaying.js`, turn it off: `spicetify config extensions webnowplaying.js-` and then
+`spicetify apply`.
+
+### Other ways
+
+**From Earshot.** With Spicetify installed, open the Earshot panel from its icon next to the clock. The *Overview* offers the
+extension: press **Install**. Earshot downloads the latest release, checks that it is signed by the author, turns off the
+stock `webnowplaying.js`, turns this one on and restarts the player.
 
 **By hand.** Put `earshot.js` from the [latest release](https://github.com/davidxx04/earshot-spicetify/releases/latest) in
 `%APPDATA%\spicetify\Extensions`, then in PowerShell:
@@ -30,6 +40,8 @@ spicetify config extensions webnowplaying.js-
 spicetify config extensions earshot.js
 spicetify apply
 ```
+
+### Check it
 
 It works when the Earshot panel says *Spicetify extension: Connected* and the phone shows **Playlists** and **Search**.
 
